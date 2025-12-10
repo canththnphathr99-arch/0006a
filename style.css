@@ -1,0 +1,158 @@
+body {
+    background: #e5e5e5; /* ปรับเทาให้เหมือนภาพตัวอย่าง */
+    font-family: 'Prompt', sans-serif;
+    margin: 0;
+    padding: 0;
+}
+
+/* ----- HEADER ----- */
+.header {
+    width: 100%;
+    background: #2d2f3a;
+    color: white;
+    padding: 30px 20px;
+    text-align: center;
+    margin-bottom: 30px;
+    border-radius: 0 0 20px 20px;
+    box-sizing: border-box;
+}
+
+.header h1 {
+    font-size: 2.2rem;
+    margin-bottom: 5px;
+}
+
+/* ----- GAME CARD ----- */
+.game-card {
+    border-radius: 15px;
+    overflow: hidden;
+    transition: 0.3s ease;
+    cursor: pointer;
+}
+
+.game-card img {
+    height: 250px;
+    object-fit: cover;
+}
+
+.game-card:hover {
+    transform: translateY(-7px);
+    box-shadow: 0px 10px 25px rgba(0,0,0,0.25);
+}
+
+.game-card .btn {
+    border-radius: 8px;
+    font-size: 16px;
+    padding: 10px;
+    font-weight: 600;
+}
+
+.container {
+    margin-bottom: 40px;
+}
+
+/* ----- GAME BUTTON COLORS ----- */
+.btn-roblox {
+    background-color: #007bff;
+    border-color: #006ae6;
+}
+.btn-valorant {
+    background-color: #ff4655;
+    border-color: #e63a48;
+}
+.btn-uma {
+    background-color: #34c759;
+    border-color: #28a745;
+}
+.btn-hsr {
+    background-color: #1e1e2e;
+    border-color: #10101a;
+    color: white;
+}
+.btn-zzz {
+    background-color: #6c757d;
+    border-color: #5a6268;
+}
+
+.btn-miles {
+    background-color: #b30000;
+    border-color: #8c0000;
+    color: white;
+}
+.btn-spiderman2 {
+    background-color: #0033cc;
+    border-color: #002699;
+    color: white;
+}
+.btn-wuwa {
+    background-color: #d4a017;
+    border-color: #b3860f;
+}
+.btn-ultrarumble {
+    background-color: #4b0082;
+    border-color: #3a0066;
+    color: white;
+}
+
+/* SOLO LEVELING */
+.btn-solo {
+    background: linear-gradient(45deg, #0a0a0a, #1e3a8a);
+    color: white;
+    border: none;
+    transition: 0.25s;
+}
+.btn-solo:hover {
+    background: linear-gradient(45deg, #1e3a8a, #0a0a0a);
+    transform: scale(1.03);
+}
+
+.btn-inazuma {
+    background: linear-gradient(45deg, #1d4ed8, #facc15);
+    color: black;
+    font-weight: bold;
+    border: none;
+}
+.btn-inazuma:hover {
+    background: linear-gradient(45deg, #facc15, #1d4ed8);
+    transform: scale(1.03);
+}
+
+/* MiSide */
+.btn-miside {
+    background: linear-gradient(45deg, #ff007f, #6600ff);
+    color: white;
+    font-weight: bold;
+    border: none;
+}
+.btn-miside:hover {
+    background: linear-gradient(45deg, #6600ff, #ff007f);
+    transform: scale(1.03);
+}
+
+/* Anime Buttons */
+.btn-anime1 {
+    background: linear-gradient(45deg, #ff4d4d, #b30000);
+    color: white;
+    font-weight: bold;
+}
+.btn-anime1:hover {
+    transform: scale(1.03);
+}
+
+.btn-anime2 {
+    background: linear-gradient(45deg, #4444ff, #000099);
+    color: white;
+    font-weight: bold;
+}
+.btn-anime2:hover {
+    transform: scale(1.03);
+}
+
+.btn-anime3 {
+    background: linear-gradient(45deg, #ffaa00, #cc5500);
+    color: white;
+    font-weight: bold;
+}
+.btn-anime3:hover {
+    transform: scale(1.03);
+}
